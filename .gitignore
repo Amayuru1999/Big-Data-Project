@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / editor files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment / local config
+.env
+.env.*
+
+# Logs
+*.log
+
+# Airflow / Spark / runtime outputs
+airflow.db
+standalone-metastore/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Generated project data
+data/checkpoints/
+data/raw_logs/
+data/reports/
+
+# Keep the data directory itself if needed
+!data/
